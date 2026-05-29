@@ -1,0 +1,73 @@
+liga,club,temporada,temporada_inicio_anio,fase_covid,ingresos_totales_eur_m,asistencia_media,aforo_estadio,ocupacion_pct,valor_plantilla_eur_m,fuentes
+LaLiga,Real Madrid,2019/20,2019,Impacto inicial,714.9,66875.0,83186,80.4,913.75,Money League 2021; Transfermarkt
+LaLiga,Real Madrid,2020/21,2020,Durante,640.7,0.0,83186,0.0,787.3,Money League 2022; Transfermarkt
+LaLiga,Real Madrid,2021/22,2021,Reapertura gradual,709.1,41304.0,83186,49.7,770.75,Money League 2023; Transfermarkt
+LaLiga,Real Madrid,2022/23,2022,Recuperacion,831.4,56644.0,83186,68.1,923.45,Money League 2024; Transfermarkt
+LaLiga,Real Madrid,2023/24,2023,Recuperacion,1045.9,72061.0,83186,86.6,1140.0,Money League 2025; Transfermarkt
+LaLiga,Real Madrid,2024/25,2024,Post / nuevo record,1161.0,72692.0,83186,87.4,1350.0,Money League 2026; Transfermarkt
+LaLiga,FC Barcelona,2019/20,2019,Impacto inicial,715.1,73588.0,62657,117.4,930.28,Money League 2021; Transfermarkt
+LaLiga,FC Barcelona,2020/21,2020,Durante,582.1,0.0,62657,0.0,813.5,Money League 2022; Transfermarkt
+LaLiga,FC Barcelona,2021/22,2021,Reapertura gradual,634.0,53982.0,62657,86.2,735.6,Money League 2023; Transfermarkt
+LaLiga,FC Barcelona,2022/23,2022,Recuperacion,695.8,83498.0,62657,133.3,836.8,Money League 2024; Transfermarkt
+LaLiga,FC Barcelona,2023/24,2023,Recuperacion,767.6,39843.0,62657,63.6,916.2,Money League 2025; Transfermarkt
+LaLiga,FC Barcelona,2024/25,2024,Post / nuevo record,974.8,45953.0,62657,73.3,1080.0,Money League 2026; Transfermarkt
+LaLiga,Atletico de Madrid,2019/20,2019,Impacto inicial,331.8,57314.0,70460,81.3,720.15,Money League 2021; Transfermarkt
+LaLiga,Atletico de Madrid,2020/21,2020,Durante,332.8,0.0,70460,0.0,773.1,Money League 2022; Transfermarkt
+LaLiga,Atletico de Madrid,2021/22,2021,Reapertura gradual,391.3,48039.0,70460,68.2,661.8,Money League 2023; Transfermarkt
+LaLiga,Atletico de Madrid,2022/23,2022,Recuperacion,,55800.0,70460,79.2,534.3,Transfermarkt
+LaLiga,Atletico de Madrid,2023/24,2023,Recuperacion,409.5,59731.0,70460,84.8,458.45,Money League 2025; Transfermarkt
+LaLiga,Atletico de Madrid,2024/25,2024,Post / nuevo record,454.5,60883.0,70460,86.4,542.5,Money League 2026; Transfermarkt
+Premier League,Manchester City,2019/20,2019,Impacto inicial,549.2,54219.0,61000,88.9,1050.0,Money League 2021; Transfermarkt
+Premier League,Manchester City,2020/21,2020,Durante,644.9,10000.0,61000,16.4,1040.0,Money League 2022; Transfermarkt
+Premier League,Manchester City,2021/22,2021,Reapertura gradual,726.2,52738.0,61000,86.5,1000.0,Money League 2023; Transfermarkt
+Premier League,Manchester City,2022/23,2022,Recuperacion,826.0,53249.0,61000,87.3,1150.0,Money League 2024; Transfermarkt
+Premier League,Manchester City,2023/24,2023,Recuperacion,837.7,53288.0,61000,87.4,1460.0,Money League 2025; Transfermarkt
+Premier League,Manchester City,2024/25,2024,Post / nuevo record,829.3,53576.0,61000,87.8,1360.0,Money League 2026; Transfermarkt
+Premier League,Manchester United,2019/20,2019,Impacto inicial,580.4,72710.0,74879,97.1,670.45,Money League 2021; Transfermarkt
+Premier League,Manchester United,2020/21,2020,Durante,558.0,10000.0,74879,13.4,770.05,Money League 2022; Transfermarkt
+Premier League,Manchester United,2021/22,2021,Reapertura gradual,684.1,73150.0,74879,97.7,769.15,Money League 2023; Transfermarkt
+Premier League,Manchester United,2022/23,2022,Recuperacion,648.5,73815.0,74879,98.6,847.75,Money League 2024; Transfermarkt
+Premier League,Manchester United,2023/24,2023,Recuperacion,770.0,73534.0,74879,98.2,808.35,Money League 2025; Transfermarkt
+Premier League,Manchester United,2024/25,2024,Post / nuevo record,793.1,73815.0,74879,98.6,825.0,Money League 2026; Transfermarkt
+Premier League,Liverpool,2019/20,2019,Impacto inicial,558.6,53143.0,61276,86.7,1000.0,Money League 2021; Transfermarkt
+Premier League,Liverpool,2020/21,2020,Durante,550.4,4000.0,61276,6.5,969.65,Money League 2022; Transfermarkt
+Premier League,Liverpool,2021/22,2021,Reapertura gradual,697.1,53008.0,61276,86.5,918.9,Money League 2023; Transfermarkt
+Premier League,Liverpool,2022/23,2022,Recuperacion,682.9,53184.0,61276,86.8,811.85,Money League 2024; Transfermarkt
+Premier League,Liverpool,2023/24,2023,Recuperacion,714.6,55809.0,61276,91.1,955.65,Money League 2025; Transfermarkt
+Premier League,Liverpool,2024/25,2024,Post / nuevo record,836.1,60486.0,61276,98.7,950.95,Money League 2026; Transfermarkt
+Bundesliga,Bayern Munich,2019/20,2019,Impacto inicial,634.1,75000.0,75000,100.0,777.33,Money League 2021; Transfermarkt
+Bundesliga,Bayern Munich,2020/21,2020,Durante,611.4,250.0,75000,0.3,858.23,Money League 2022; Transfermarkt
+Bundesliga,Bayern Munich,2021/22,2021,Reapertura gradual,649.3,40146.0,75000,53.5,790.33,Money League 2023; Transfermarkt
+Bundesliga,Bayern Munich,2022/23,2022,Recuperacion,,75003.0,75000,100.0,948.95,Transfermarkt
+Bundesliga,Bayern Munich,2023/24,2023,Recuperacion,768.4,75000.0,75000,100.0,965.15,Money League 2025; Transfermarkt
+Bundesliga,Bayern Munich,2024/25,2024,Post / nuevo record,860.6,75000.0,75000,100.0,953.55,Money League 2026; Transfermarkt
+Bundesliga,Borussia Dortmund,2019/20,2019,Impacto inicial,365.7,81171.0,81365,99.8,654.05,Money League 2021; Transfermarkt
+Bundesliga,Borussia Dortmund,2020/21,2020,Durante,337.6,7033.0,81365,8.6,628.4,Money League 2022; Transfermarkt
+Bundesliga,Borussia Dortmund,2021/22,2021,Reapertura gradual,354.5,41800.0,81365,51.4,558.98,Money League 2023; Transfermarkt
+Bundesliga,Borussia Dortmund,2022/23,2022,Recuperacion,,81228.0,81365,99.8,567.55,Transfermarkt
+Bundesliga,Borussia Dortmund,2023/24,2023,Recuperacion,515.8,81305.0,81365,99.9,494.8,Money League 2025; Transfermarkt
+Bundesliga,Borussia Dortmund,2024/25,2024,Post / nuevo record,531.3,81365.0,81365,100.0,508.28,Money League 2026; Transfermarkt
+Bundesliga,RB Leipzig,2019/20,2019,Impacto inicial,,40809.0,47069,86.7,570.48,Transfermarkt
+Bundesliga,RB Leipzig,2020/21,2020,Durante,,6000.0,47069,12.7,574.95,Transfermarkt
+Bundesliga,RB Leipzig,2021/22,2021,Reapertura gradual,,28932.0,47069,61.5,498.95,Transfermarkt
+Bundesliga,RB Leipzig,2022/23,2022,Recuperacion,,45643.0,47069,97.0,486.4,Transfermarkt
+Bundesliga,RB Leipzig,2023/24,2023,Recuperacion,,45175.0,47069,96.0,545.4,Transfermarkt
+Bundesliga,RB Leipzig,2024/25,2024,Post / nuevo record,,45045.0,47069,95.7,513.7,Transfermarkt
+Serie A,Juventus,2019/20,2019,Impacto inicial,397.9,39681.0,41507,95.6,661.88,Money League 2021; Transfermarkt
+Serie A,Juventus,2020/21,2020,Durante,433.5,1000.0,41507,2.4,633.3,Money League 2022; Transfermarkt
+Serie A,Juventus,2021/22,2021,Reapertura gradual,398.0,23800.0,41507,57.3,642.5,Money League 2023; Transfermarkt
+Serie A,Juventus,2022/23,2022,Recuperacion,,37672.0,41507,90.8,483.13,Transfermarkt
+Serie A,Juventus,2023/24,2023,Recuperacion,355.5,39345.0,41507,94.8,504.53,Money League 2025; Transfermarkt
+Serie A,Juventus,2024/25,2024,Post / nuevo record,401.7,40237.0,41507,96.9,628.73,Money League 2026; Transfermarkt
+Serie A,Inter de Milan,2019/20,2019,Impacto inicial,291.5,65800.0,75923,86.7,606.05,Money League 2021; Transfermarkt
+Serie A,Inter de Milan,2020/21,2020,Durante,330.9,1000.0,75923,1.3,663.9,Money League 2022; Transfermarkt
+Serie A,Inter de Milan,2021/22,2021,Reapertura gradual,306.4,44999.0,75923,59.3,558.55,Money League 2023; Transfermarkt
+Serie A,Inter de Milan,2022/23,2022,Recuperacion,,72630.0,75923,95.7,567.55,Transfermarkt
+Serie A,Inter de Milan,2023/24,2023,Recuperacion,392.3,72838.0,75923,95.9,654.85,Money League 2025; Transfermarkt
+Serie A,Inter de Milan,2024/25,2024,Post / nuevo record,537.5,70129.0,75923,92.4,741.85,Money League 2026; Transfermarkt
+Serie A,AC Milan,2019/20,2019,Impacto inicial,,53957.0,75923,71.1,404.33,Transfermarkt
+Serie A,AC Milan,2020/21,2020,Durante,,1000.0,75923,1.3,547.78,Transfermarkt
+Serie A,AC Milan,2021/22,2021,Reapertura gradual,263.2,44015.0,75923,58.0,546.95,Money League 2023; Transfermarkt
+Serie A,AC Milan,2022/23,2022,Recuperacion,,71880.0,75923,94.7,545.1,Transfermarkt
+Serie A,AC Milan,2023/24,2023,Recuperacion,398.4,72000.0,75923,94.8,571.41,Money League 2025; Transfermarkt
+Serie A,AC Milan,2024/25,2024,Post / nuevo record,410.4,71512.0,75923,94.2,581.7,Money League 2026; Transfermarkt

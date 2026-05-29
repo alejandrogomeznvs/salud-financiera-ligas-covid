@@ -1,0 +1,107 @@
+liga,temporada,metrica,valor,unidad,tipo,fuente
+Premier League,2019/20,ingresos_totales,4493,GBP_m,real,ARFF2025 Chart1
+Premier League,2020/21,ingresos_totales,4869,GBP_m,real,ARFF2025 Chart1
+Premier League,2020/21,ingresos_tv,3345,GBP_m,real,ARFF2025 Chart1 (69%)
+Premier League,2021/22,ingresos_totales,5455,GBP_m,real,ARFF2025 Chart7
+Premier League,2021/22,ingresos_tv,2954,GBP_m,real,ARFF2025 Chart7 (54%)
+Premier League,2021/22,ingresos_comercial,1738,GBP_m,real,ARFF2025 Chart7 (32%)
+Premier League,2021/22,ingresos_taquilla,763,GBP_m,real,ARFF2025 Chart7 (14%)
+Premier League,2022/23,ingresos_totales,6054,GBP_m,real,ARFF2025 Chart7
+Premier League,2022/23,ingresos_totales,6963,EUR_m,real,ARFF2025 Chart4
+Premier League,2022/23,ingresos_tv,3232,GBP_m,real,ARFF2025 Chart7 (53%)
+Premier League,2022/23,ingresos_comercial,1956,GBP_m,real,ARFF2025 Chart7 (32%)
+Premier League,2022/23,ingresos_taquilla,867,GBP_m,real,ARFF2025 Chart7 (14%)
+Premier League,2023/24,ingresos_totales,6315,GBP_m,real,ARFF2025 Chart7
+Premier League,2023/24,ingresos_totales,7353,EUR_m,real,ARFF2025 Chart4
+Premier League,2023/24,ingresos_tv,3285,GBP_m,real,ARFF2025 Chart7 (52%)
+Premier League,2023/24,ingresos_comercial,2122,GBP_m,real,ARFF2025 Chart7 (34%)
+Premier League,2023/24,ingresos_taquilla,909,GBP_m,real,ARFF2025 Chart7 (14%)
+Premier League,2024/25,ingresos_totales,6601,GBP_m,proyeccion,ARFF2025 Chart7 (proyeccion)
+Premier League,2024/25,ingresos_tv,3350,GBP_m,proyeccion,ARFF2025 Chart7 (51%)
+Premier League,2024/25,ingresos_comercial,2257,GBP_m,proyeccion,ARFF2025 Chart7 (34%)
+Premier League,2024/25,ingresos_taquilla,993,GBP_m,proyeccion,ARFF2025 Chart7 (15%)
+Bundesliga,2022/23,ingresos_totales,3835,EUR_m,real,ARFF2025 Chart4
+Bundesliga,2023/24,ingresos_totales,3797,EUR_m,real,ARFF2025 Chart4
+Bundesliga,2023/24,ingresos_comercial,1700,EUR_m,real,ARFF2025 narrativa (46%)
+Bundesliga,2023/24,ingresos_taquilla,500,EUR_m,aprox,ARFF2025 narrativa (~0.5bn)
+Bundesliga,2023/24,ingresos_tv,1597,EUR_m,derivado,total-comercial-taquilla
+Bundesliga,2024/25,ingresos_totales,3900,EUR_m,proyeccion,ARFF2025 chart (proyeccion aprox)
+Bundesliga,2022/23,asistencia_media,42992,espectadores,real,ARFF2025 narrativa
+Bundesliga,2023/24,asistencia_media,39506,espectadores,real,ARFF2025 narrativa
+LaLiga,2022/23,ingresos_totales,3535,EUR_m,real,ARFF2025 Chart4
+LaLiga,2023/24,ingresos_totales,3764,EUR_m,real,ARFF2025 Chart4
+LaLiga,2023/24,ingresos_tv,1800,EUR_m,real,ARFF2025 narrativa (48%)
+LaLiga,2023/24,ingresos_taquilla,700,EUR_m,aprox,ARFF2025 narrativa (~0.7bn +28%)
+LaLiga,2023/24,ingresos_comercial,1264,EUR_m,derivado,total-tv-taquilla
+LaLiga,2024/25,ingresos_totales,4000,EUR_m,proyeccion,ARFF2025 chart (proyeccion aprox)
+Serie A,2022/23,ingresos_totales,2856,EUR_m,real,ARFF2025 Chart4
+Serie A,2023/24,ingresos_totales,2904,EUR_m,real,ARFF2025 Chart4
+Serie A,2023/24,ingresos_comercial,1000,EUR_m,real,ARFF2025 narrativa (+9%)
+Serie A,2023/24,ingresos_taquilla,400,EUR_m,real,ARFF2025 narrativa (+2%)
+Serie A,2023/24,ingresos_tv,1504,EUR_m,derivado,total-comercial-taquilla
+Serie A,2024/25,ingresos_totales,3000,EUR_m,proyeccion,ARFF2025 chart (proyeccion aprox)
+Serie A,2022/23,asistencia_media,29537,espectadores,real,ARFF2025 narrativa
+Serie A,2023/24,asistencia_media,30916,espectadores,real,ARFF2025 narrativa
+Premier League,2019/20,ingresos_totales,5123,EUR_m,real,ARFF2022 Chart4
+Bundesliga,2019/20,ingresos_totales,3208,EUR_m,real,ARFF2022 Chart4
+LaLiga,2019/20,ingresos_totales,3114,EUR_m,real,ARFF2022 Chart4
+Serie A,2019/20,ingresos_totales,2057,EUR_m,real,ARFF2022 Chart4
+Premier League,2020/21,ingresos_totales,5492,EUR_m,real,ARFF2022 Chart4
+Bundesliga,2020/21,ingresos_totales,3005,EUR_m,real,ARFF2022 Chart4
+LaLiga,2020/21,ingresos_totales,2948,EUR_m,real,ARFF2022 Chart4
+Serie A,2020/21,ingresos_totales,2527,EUR_m,real,ARFF2022 Chart4
+Premier League,2021/22,ingresos_totales,6442,EUR_m,real,ARFF2023 Chart4
+Bundesliga,2021/22,ingresos_totales,3149,EUR_m,real,ARFF2023 Chart4
+LaLiga,2021/22,ingresos_totales,3277,EUR_m,real,ARFF2023 Chart4
+Serie A,2021/22,ingresos_totales,2350,EUR_m,real,ARFF2023 Chart4
+Premier League,2021/22,ingresos_tv,3488,EUR_m,real,ARFF2023 Chart2 (broadcast 54%)
+Premier League,2021/22,ingresos_comercial,2053,EUR_m,real,ARFF2023 Chart2 (32%)
+Premier League,2021/22,ingresos_taquilla,901,EUR_m,real,ARFF2023 Chart2 (14%)
+LaLiga,2019/20,valor_plantilla,5430,EUR_m,real,Transfermarkt ES1 saison2019
+LaLiga,2020/21,valor_plantilla,5220,EUR_m,real,Transfermarkt ES1 saison2020
+LaLiga,2021/22,valor_plantilla,5230,EUR_m,real,Transfermarkt ES1 saison2021
+LaLiga,2022/23,valor_plantilla,5260,EUR_m,real,Transfermarkt ES1 saison2022
+LaLiga,2023/24,valor_plantilla,5630,EUR_m,real,Transfermarkt ES1 saison2023
+LaLiga,2024/25,valor_plantilla,5740,EUR_m,real,Transfermarkt ES1 saison2024
+Premier League,2019/20,valor_plantilla,8300,EUR_m,real,Transfermarkt GB1 saison2019
+Premier League,2020/21,valor_plantilla,9160,EUR_m,real,Transfermarkt GB1 saison2020
+Premier League,2021/22,valor_plantilla,9340,EUR_m,real,Transfermarkt GB1 saison2021
+Premier League,2022/23,valor_plantilla,11320,EUR_m,real,Transfermarkt GB1 saison2022
+Premier League,2023/24,valor_plantilla,12220,EUR_m,real,Transfermarkt GB1 saison2023
+Premier League,2024/25,valor_plantilla,12640,EUR_m,real,Transfermarkt GB1 saison2024
+Bundesliga,2019/20,valor_plantilla,4470,EUR_m,real,Transfermarkt L1 saison2019
+Bundesliga,2020/21,valor_plantilla,4800,EUR_m,real,Transfermarkt L1 saison2020
+Bundesliga,2021/22,valor_plantilla,4350,EUR_m,real,Transfermarkt L1 saison2021
+Bundesliga,2022/23,valor_plantilla,4660,EUR_m,real,Transfermarkt L1 saison2022
+Bundesliga,2023/24,valor_plantilla,4900,EUR_m,real,Transfermarkt L1 saison2023
+Bundesliga,2024/25,valor_plantilla,5100,EUR_m,real,Transfermarkt L1 saison2024
+Serie A,2019/20,valor_plantilla,4990,EUR_m,real,Transfermarkt IT1 saison2019
+Serie A,2020/21,valor_plantilla,5440,EUR_m,real,Transfermarkt IT1 saison2020
+Serie A,2021/22,valor_plantilla,5300,EUR_m,real,Transfermarkt IT1 saison2021
+Serie A,2022/23,valor_plantilla,5140,EUR_m,real,Transfermarkt IT1 saison2022
+Serie A,2023/24,valor_plantilla,5410,EUR_m,real,Transfermarkt IT1 saison2023
+Serie A,2024/25,valor_plantilla,5930,EUR_m,real,Transfermarkt IT1 saison2024
+Premier League,2019/20,asistencia_media,39315,espectadores,real,Transfermarkt besucher (pre-COVID partial)
+Premier League,2020/21,asistencia_media,5184,espectadores,real,Transfermarkt besucher (puerta cerrada/aforo limitado)
+Premier League,2021/22,asistencia_media,39516,espectadores,real,Transfermarkt besucher
+Premier League,2022/23,asistencia_media,40236,espectadores,real,Transfermarkt besucher
+Premier League,2023/24,asistencia_media,38557,espectadores,real,Transfermarkt besucher
+Premier League,2024/25,asistencia_media,40474,espectadores,real,Transfermarkt besucher
+Bundesliga,2019/20,asistencia_media,40867,espectadores,real,Transfermarkt besucher (pre-COVID partial)
+Bundesliga,2020/21,asistencia_media,4600,espectadores,real,Transfermarkt besucher (puerta cerrada/aforo limitado)
+Bundesliga,2021/22,asistencia_media,22341,espectadores,real,Transfermarkt besucher (aforo limitado parte)
+Bundesliga,2022/23,asistencia_media,42992,espectadores,real,Transfermarkt besucher
+Bundesliga,2023/24,asistencia_media,39506,espectadores,real,Transfermarkt besucher
+Bundesliga,2024/25,asistencia_media,38662,espectadores,real,Transfermarkt besucher
+LaLiga,2019/20,asistencia_media,29232,espectadores,real,Transfermarkt besucher (pre-COVID partial)
+LaLiga,2020/21,asistencia_media,3529,espectadores,real,Transfermarkt besucher (puerta cerrada total)
+LaLiga,2021/22,asistencia_media,22972,espectadores,real,Transfermarkt besucher (aforo limitado parte)
+LaLiga,2022/23,asistencia_media,29574,espectadores,real,Transfermarkt besucher
+LaLiga,2023/24,asistencia_media,29076,espectadores,real,Transfermarkt besucher
+LaLiga,2024/25,asistencia_media,30015,espectadores,real,Transfermarkt besucher
+Serie A,2019/20,asistencia_media,27226,espectadores,real,Transfermarkt besucher (pre-COVID partial)
+Serie A,2020/21,asistencia_media,946,espectadores,real,Transfermarkt besucher (puerta cerrada total)
+Serie A,2021/22,asistencia_media,18235,espectadores,real,Transfermarkt besucher (aforo limitado parte)
+Serie A,2022/23,asistencia_media,29537,espectadores,real,Transfermarkt besucher
+Serie A,2023/24,asistencia_media,30916,espectadores,real,Transfermarkt besucher
+Serie A,2024/25,asistencia_media,30772,espectadores,real,Transfermarkt besucher

@@ -1,0 +1,203 @@
+liga,club,temporada,metrica,valor,unidad,tipo,fuente
+LaLiga,Real Madrid,2024/25,ingresos_totales,1161.0,EUR_m,real,Money League 2026
+LaLiga,FC Barcelona,2024/25,ingresos_totales,974.8,EUR_m,real,Money League 2026
+LaLiga,Atletico de Madrid,2024/25,ingresos_totales,454.5,EUR_m,real,Money League 2026
+Premier League,Manchester City,2024/25,ingresos_totales,829.3,EUR_m,real,Money League 2026
+Premier League,Manchester United,2024/25,ingresos_totales,793.1,EUR_m,real,Money League 2026
+Premier League,Liverpool,2024/25,ingresos_totales,836.1,EUR_m,real,Money League 2026
+Bundesliga,Bayern Munich,2024/25,ingresos_totales,860.6,EUR_m,real,Money League 2026
+Bundesliga,Borussia Dortmund,2024/25,ingresos_totales,531.3,EUR_m,real,Money League 2026
+Serie A,Juventus,2024/25,ingresos_totales,401.7,EUR_m,real,Money League 2026
+Serie A,Inter de Milan,2024/25,ingresos_totales,537.5,EUR_m,real,Money League 2026
+Serie A,AC Milan,2024/25,ingresos_totales,410.4,EUR_m,real,Money League 2026
+LaLiga,Real Madrid,2019/20,valor_plantilla,913.75,EUR_m,real,Transfermarkt
+LaLiga,Real Madrid,2020/21,valor_plantilla,787.30,EUR_m,real,Transfermarkt
+LaLiga,Real Madrid,2021/22,valor_plantilla,770.75,EUR_m,real,Transfermarkt
+LaLiga,Real Madrid,2022/23,valor_plantilla,923.45,EUR_m,real,Transfermarkt
+LaLiga,Real Madrid,2023/24,valor_plantilla,1140,EUR_m,real,Transfermarkt
+LaLiga,Real Madrid,2024/25,valor_plantilla,1350,EUR_m,real,Transfermarkt
+LaLiga,FC Barcelona,2019/20,valor_plantilla,930.28,EUR_m,real,Transfermarkt
+LaLiga,FC Barcelona,2020/21,valor_plantilla,813.50,EUR_m,real,Transfermarkt
+LaLiga,FC Barcelona,2021/22,valor_plantilla,735.60,EUR_m,real,Transfermarkt
+LaLiga,FC Barcelona,2022/23,valor_plantilla,836.80,EUR_m,real,Transfermarkt
+LaLiga,FC Barcelona,2023/24,valor_plantilla,916.20,EUR_m,real,Transfermarkt
+LaLiga,FC Barcelona,2024/25,valor_plantilla,1080,EUR_m,real,Transfermarkt
+LaLiga,Atletico de Madrid,2019/20,valor_plantilla,720.15,EUR_m,real,Transfermarkt
+LaLiga,Atletico de Madrid,2020/21,valor_plantilla,773.10,EUR_m,real,Transfermarkt
+LaLiga,Atletico de Madrid,2021/22,valor_plantilla,661.80,EUR_m,real,Transfermarkt
+LaLiga,Atletico de Madrid,2022/23,valor_plantilla,534.30,EUR_m,real,Transfermarkt
+LaLiga,Atletico de Madrid,2023/24,valor_plantilla,458.45,EUR_m,real,Transfermarkt
+LaLiga,Atletico de Madrid,2024/25,valor_plantilla,542.50,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2019/20,valor_plantilla,1050,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2020/21,valor_plantilla,1040,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2021/22,valor_plantilla,1000,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2022/23,valor_plantilla,1150,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2023/24,valor_plantilla,1460,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2024/25,valor_plantilla,1360,EUR_m,real,Transfermarkt
+Premier League,Liverpool,2019/20,valor_plantilla,1000,EUR_m,real,Transfermarkt
+Premier League,Liverpool,2020/21,valor_plantilla,969.65,EUR_m,real,Transfermarkt
+Premier League,Liverpool,2021/22,valor_plantilla,918.90,EUR_m,real,Transfermarkt
+Premier League,Liverpool,2022/23,valor_plantilla,811.85,EUR_m,real,Transfermarkt
+Premier League,Liverpool,2023/24,valor_plantilla,955.65,EUR_m,real,Transfermarkt
+Premier League,Liverpool,2024/25,valor_plantilla,950.95,EUR_m,real,Transfermarkt
+Premier League,Manchester United,2019/20,valor_plantilla,670.45,EUR_m,real,Transfermarkt
+Premier League,Manchester United,2020/21,valor_plantilla,770.05,EUR_m,real,Transfermarkt
+Premier League,Manchester United,2021/22,valor_plantilla,769.15,EUR_m,real,Transfermarkt
+Premier League,Manchester United,2022/23,valor_plantilla,847.75,EUR_m,real,Transfermarkt
+Premier League,Manchester United,2023/24,valor_plantilla,808.35,EUR_m,real,Transfermarkt
+Premier League,Manchester United,2024/25,valor_plantilla,825.00,EUR_m,real,Transfermarkt
+Bundesliga,Bayern Munich,2019/20,valor_plantilla,777.33,EUR_m,real,Transfermarkt
+Bundesliga,Bayern Munich,2020/21,valor_plantilla,858.23,EUR_m,real,Transfermarkt
+Bundesliga,Bayern Munich,2021/22,valor_plantilla,790.33,EUR_m,real,Transfermarkt
+Bundesliga,Bayern Munich,2022/23,valor_plantilla,948.95,EUR_m,real,Transfermarkt
+Bundesliga,Bayern Munich,2023/24,valor_plantilla,965.15,EUR_m,real,Transfermarkt
+Bundesliga,Bayern Munich,2024/25,valor_plantilla,953.55,EUR_m,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2019/20,valor_plantilla,654.05,EUR_m,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2020/21,valor_plantilla,628.40,EUR_m,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2021/22,valor_plantilla,558.98,EUR_m,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2022/23,valor_plantilla,567.55,EUR_m,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2023/24,valor_plantilla,494.80,EUR_m,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2024/25,valor_plantilla,508.28,EUR_m,real,Transfermarkt
+Bundesliga,RB Leipzig,2019/20,valor_plantilla,570.48,EUR_m,real,Transfermarkt
+Bundesliga,RB Leipzig,2020/21,valor_plantilla,574.95,EUR_m,real,Transfermarkt
+Bundesliga,RB Leipzig,2021/22,valor_plantilla,498.95,EUR_m,real,Transfermarkt
+Bundesliga,RB Leipzig,2022/23,valor_plantilla,486.40,EUR_m,real,Transfermarkt
+Bundesliga,RB Leipzig,2023/24,valor_plantilla,545.40,EUR_m,real,Transfermarkt
+Bundesliga,RB Leipzig,2024/25,valor_plantilla,513.70,EUR_m,real,Transfermarkt
+Serie A,Juventus,2019/20,valor_plantilla,661.88,EUR_m,real,Transfermarkt
+Serie A,Juventus,2020/21,valor_plantilla,633.30,EUR_m,real,Transfermarkt
+Serie A,Juventus,2021/22,valor_plantilla,642.50,EUR_m,real,Transfermarkt
+Serie A,Juventus,2022/23,valor_plantilla,483.13,EUR_m,real,Transfermarkt
+Serie A,Juventus,2023/24,valor_plantilla,504.53,EUR_m,real,Transfermarkt
+Serie A,Juventus,2024/25,valor_plantilla,628.73,EUR_m,real,Transfermarkt
+Serie A,Inter de Milan,2019/20,valor_plantilla,606.05,EUR_m,real,Transfermarkt
+Serie A,Inter de Milan,2020/21,valor_plantilla,663.90,EUR_m,real,Transfermarkt
+Serie A,Inter de Milan,2021/22,valor_plantilla,558.55,EUR_m,real,Transfermarkt
+Serie A,Inter de Milan,2022/23,valor_plantilla,567.55,EUR_m,real,Transfermarkt
+Serie A,Inter de Milan,2023/24,valor_plantilla,654.85,EUR_m,real,Transfermarkt
+Serie A,Inter de Milan,2024/25,valor_plantilla,741.85,EUR_m,real,Transfermarkt
+Serie A,AC Milan,2019/20,valor_plantilla,404.33,EUR_m,real,Transfermarkt
+Serie A,AC Milan,2020/21,valor_plantilla,547.78,EUR_m,real,Transfermarkt
+Serie A,AC Milan,2021/22,valor_plantilla,546.95,EUR_m,real,Transfermarkt
+Serie A,AC Milan,2022/23,valor_plantilla,545.10,EUR_m,real,Transfermarkt
+Serie A,AC Milan,2023/24,valor_plantilla,571.41,EUR_m,real,Transfermarkt
+Serie A,AC Milan,2024/25,valor_plantilla,581.70,EUR_m,real,Transfermarkt
+Premier League,Manchester City,2019/20,asistencia_media,54219,espectadores,real,Transfermarkt
+Premier League,Manchester City,2020/21,asistencia_media,10000,espectadores,real,Transfermarkt (COVID limitado)
+Premier League,Manchester City,2021/22,asistencia_media,52738,espectadores,real,Transfermarkt
+Premier League,Manchester City,2022/23,asistencia_media,53249,espectadores,real,Transfermarkt
+Premier League,Manchester City,2023/24,asistencia_media,53288,espectadores,real,Transfermarkt
+Premier League,Manchester City,2024/25,asistencia_media,53576,espectadores,real,Transfermarkt
+Premier League,Manchester United,2019/20,asistencia_media,72710,espectadores,real,Transfermarkt
+Premier League,Manchester United,2020/21,asistencia_media,10000,espectadores,real,Transfermarkt (COVID limitado)
+Premier League,Manchester United,2021/22,asistencia_media,73150,espectadores,real,Transfermarkt
+Premier League,Manchester United,2022/23,asistencia_media,73815,espectadores,real,Transfermarkt
+Premier League,Manchester United,2023/24,asistencia_media,73534,espectadores,real,Transfermarkt
+Premier League,Manchester United,2024/25,asistencia_media,73815,espectadores,real,Transfermarkt
+Premier League,Liverpool,2019/20,asistencia_media,53143,espectadores,real,Transfermarkt
+Premier League,Liverpool,2020/21,asistencia_media,4000,espectadores,real,Transfermarkt (COVID limitado)
+Premier League,Liverpool,2021/22,asistencia_media,53008,espectadores,real,Transfermarkt
+Premier League,Liverpool,2022/23,asistencia_media,53184,espectadores,real,Transfermarkt
+Premier League,Liverpool,2023/24,asistencia_media,55809,espectadores,real,Transfermarkt
+Premier League,Liverpool,2024/25,asistencia_media,60486,espectadores,real,Transfermarkt
+Bundesliga,Bayern Munich,2019/20,asistencia_media,75000,espectadores,real,Transfermarkt
+Bundesliga,Bayern Munich,2020/21,asistencia_media,250,espectadores,real,Transfermarkt (COVID)
+Bundesliga,Bayern Munich,2021/22,asistencia_media,40146,espectadores,real,Transfermarkt
+Bundesliga,Bayern Munich,2022/23,asistencia_media,75003,espectadores,real,Transfermarkt
+Bundesliga,Bayern Munich,2023/24,asistencia_media,75000,espectadores,real,Transfermarkt
+Bundesliga,Bayern Munich,2024/25,asistencia_media,75000,espectadores,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2019/20,asistencia_media,81171,espectadores,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2020/21,asistencia_media,7033,espectadores,real,Transfermarkt (COVID)
+Bundesliga,Borussia Dortmund,2021/22,asistencia_media,41800,espectadores,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2022/23,asistencia_media,81228,espectadores,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2023/24,asistencia_media,81305,espectadores,real,Transfermarkt
+Bundesliga,Borussia Dortmund,2024/25,asistencia_media,81365,espectadores,real,Transfermarkt
+Bundesliga,RB Leipzig,2019/20,asistencia_media,40809,espectadores,real,Transfermarkt
+Bundesliga,RB Leipzig,2020/21,asistencia_media,6000,espectadores,real,Transfermarkt (COVID)
+Bundesliga,RB Leipzig,2021/22,asistencia_media,28932,espectadores,real,Transfermarkt
+Bundesliga,RB Leipzig,2022/23,asistencia_media,45643,espectadores,real,Transfermarkt
+Bundesliga,RB Leipzig,2023/24,asistencia_media,45175,espectadores,real,Transfermarkt
+Bundesliga,RB Leipzig,2024/25,asistencia_media,45045,espectadores,real,Transfermarkt
+LaLiga,Real Madrid,2019/20,asistencia_media,66875,espectadores,real,Transfermarkt
+LaLiga,Real Madrid,2020/21,asistencia_media,0,espectadores,real,Transfermarkt (COVID puerta cerrada)
+LaLiga,Real Madrid,2021/22,asistencia_media,41304,espectadores,real,Transfermarkt
+LaLiga,Real Madrid,2022/23,asistencia_media,56644,espectadores,real,Transfermarkt (Bernabéu en obras)
+LaLiga,Real Madrid,2023/24,asistencia_media,72061,espectadores,real,Transfermarkt
+LaLiga,Real Madrid,2024/25,asistencia_media,72692,espectadores,real,Transfermarkt
+LaLiga,FC Barcelona,2019/20,asistencia_media,73588,espectadores,real,Transfermarkt
+LaLiga,FC Barcelona,2020/21,asistencia_media,0,espectadores,real,Transfermarkt (COVID puerta cerrada)
+LaLiga,FC Barcelona,2021/22,asistencia_media,53982,espectadores,real,Transfermarkt
+LaLiga,FC Barcelona,2022/23,asistencia_media,83498,espectadores,real,Transfermarkt
+LaLiga,FC Barcelona,2023/24,asistencia_media,39843,espectadores,real,Transfermarkt (estadio reducido por obras Camp Nou)
+LaLiga,FC Barcelona,2024/25,asistencia_media,45953,espectadores,real,Transfermarkt (estadio reducido por obras Camp Nou)
+LaLiga,Atletico de Madrid,2019/20,asistencia_media,57314,espectadores,real,Transfermarkt
+LaLiga,Atletico de Madrid,2020/21,asistencia_media,0,espectadores,real,Transfermarkt (COVID puerta cerrada)
+LaLiga,Atletico de Madrid,2021/22,asistencia_media,48039,espectadores,real,Transfermarkt
+LaLiga,Atletico de Madrid,2022/23,asistencia_media,55800,espectadores,real,Transfermarkt
+LaLiga,Atletico de Madrid,2023/24,asistencia_media,59731,espectadores,real,Transfermarkt
+LaLiga,Atletico de Madrid,2024/25,asistencia_media,60883,espectadores,real,Transfermarkt
+Serie A,Juventus,2019/20,asistencia_media,39681,espectadores,real,Transfermarkt
+Serie A,Juventus,2020/21,asistencia_media,1000,espectadores,real,Transfermarkt (COVID)
+Serie A,Juventus,2021/22,asistencia_media,23800,espectadores,real,Transfermarkt
+Serie A,Juventus,2022/23,asistencia_media,37672,espectadores,real,Transfermarkt
+Serie A,Juventus,2023/24,asistencia_media,39345,espectadores,real,Transfermarkt
+Serie A,Juventus,2024/25,asistencia_media,40237,espectadores,real,Transfermarkt
+Serie A,Inter de Milan,2019/20,asistencia_media,65800,espectadores,real,Transfermarkt
+Serie A,Inter de Milan,2020/21,asistencia_media,1000,espectadores,real,Transfermarkt (COVID)
+Serie A,Inter de Milan,2021/22,asistencia_media,44999,espectadores,real,Transfermarkt
+Serie A,Inter de Milan,2022/23,asistencia_media,72630,espectadores,real,Transfermarkt
+Serie A,Inter de Milan,2023/24,asistencia_media,72838,espectadores,real,Transfermarkt
+Serie A,Inter de Milan,2024/25,asistencia_media,70129,espectadores,real,Transfermarkt
+Serie A,AC Milan,2019/20,asistencia_media,53957,espectadores,real,Transfermarkt
+Serie A,AC Milan,2020/21,asistencia_media,1000,espectadores,real,Transfermarkt (COVID)
+Serie A,AC Milan,2021/22,asistencia_media,44015,espectadores,real,Transfermarkt
+Serie A,AC Milan,2022/23,asistencia_media,71880,espectadores,real,Transfermarkt
+Serie A,AC Milan,2023/24,asistencia_media,72000,espectadores,real,Transfermarkt
+Serie A,AC Milan,2024/25,asistencia_media,71512,espectadores,real,Transfermarkt
+LaLiga,Real Madrid,2023/24,ingresos_totales,1045.9,EUR_m,real,Money League 2025 (derivado del cambio %26 anual; cuadra con comunicado Deloitte UK "primer club >€1bn")
+LaLiga,FC Barcelona,2023/24,ingresos_totales,767.6,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+LaLiga,Atletico de Madrid,2023/24,ingresos_totales,409.5,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Premier League,Manchester City,2023/24,ingresos_totales,837.7,EUR_m,real,Money League 2025 (derivado del cambio % anual; cuadra con €838M comunicado Deloitte UK)
+Premier League,Manchester United,2023/24,ingresos_totales,770.0,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Premier League,Liverpool,2023/24,ingresos_totales,714.6,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Bundesliga,Bayern Munich,2023/24,ingresos_totales,768.4,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Bundesliga,Borussia Dortmund,2023/24,ingresos_totales,515.8,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Serie A,Juventus,2023/24,ingresos_totales,355.5,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Serie A,Inter de Milan,2023/24,ingresos_totales,392.3,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+Serie A,AC Milan,2023/24,ingresos_totales,398.4,EUR_m,real,Money League 2025 (derivado del cambio % anual)
+LaLiga,Real Madrid,2022/23,ingresos_totales,831.4,EUR_m,real,Money League 2024 (Sportcal/Deloitte)
+LaLiga,FC Barcelona,2022/23,ingresos_totales,695.8,EUR_m,real,Money League 2024
+Premier League,Manchester City,2022/23,ingresos_totales,826.0,EUR_m,real,Money League 2024
+Premier League,Manchester United,2022/23,ingresos_totales,648.5,EUR_m,real,Money League 2024
+Premier League,Liverpool,2022/23,ingresos_totales,682.9,EUR_m,real,Money League 2024
+LaLiga,Real Madrid,2021/22,ingresos_totales,604.5,GBP_m,real,Money League 2023 (Goal.com)
+LaLiga,FC Barcelona,2021/22,ingresos_totales,540.5,GBP_m,real,Money League 2023
+LaLiga,Atletico de Madrid,2021/22,ingresos_totales,333.6,GBP_m,real,Money League 2023
+Premier League,Manchester City,2021/22,ingresos_totales,619.1,GBP_m,real,Money League 2023
+Premier League,Manchester United,2021/22,ingresos_totales,583.2,GBP_m,real,Money League 2023
+Premier League,Liverpool,2021/22,ingresos_totales,594.3,GBP_m,real,Money League 2023
+Bundesliga,Bayern Munich,2021/22,ingresos_totales,553.5,GBP_m,real,Money League 2023
+Bundesliga,Borussia Dortmund,2021/22,ingresos_totales,302.2,GBP_m,real,Money League 2023
+Serie A,Juventus,2021/22,ingresos_totales,339.3,GBP_m,real,Money League 2023
+Serie A,Inter de Milan,2021/22,ingresos_totales,261.2,GBP_m,real,Money League 2023
+Serie A,AC Milan,2021/22,ingresos_totales,224.4,GBP_m,real,Money League 2023
+LaLiga,Real Madrid,2020/21,ingresos_totales,640.7,EUR_m,real,Money League 2022 (Goal.com)
+LaLiga,FC Barcelona,2020/21,ingresos_totales,582.1,EUR_m,real,Money League 2022
+LaLiga,Atletico de Madrid,2020/21,ingresos_totales,332.8,EUR_m,real,Money League 2022
+Premier League,Manchester City,2020/21,ingresos_totales,644.9,EUR_m,real,Money League 2022
+Premier League,Manchester United,2020/21,ingresos_totales,558.0,EUR_m,real,Money League 2022
+Premier League,Liverpool,2020/21,ingresos_totales,550.4,EUR_m,real,Money League 2022
+Bundesliga,Bayern Munich,2020/21,ingresos_totales,611.4,EUR_m,real,Money League 2022
+Bundesliga,Borussia Dortmund,2020/21,ingresos_totales,337.6,EUR_m,real,Money League 2022
+Serie A,Juventus,2020/21,ingresos_totales,433.5,EUR_m,real,Money League 2022
+Serie A,Inter de Milan,2020/21,ingresos_totales,330.9,EUR_m,real,Money League 2022
+LaLiga,Real Madrid,2019/20,ingresos_totales,714.9,EUR_m,real,Money League 2021 (City AM)
+LaLiga,FC Barcelona,2019/20,ingresos_totales,715.1,EUR_m,real,Money League 2021
+LaLiga,Atletico de Madrid,2019/20,ingresos_totales,331.8,EUR_m,real,Money League 2021
+Premier League,Manchester City,2019/20,ingresos_totales,549.2,EUR_m,real,Money League 2021
+Premier League,Manchester United,2019/20,ingresos_totales,580.4,EUR_m,real,Money League 2021
+Premier League,Liverpool,2019/20,ingresos_totales,558.6,EUR_m,real,Money League 2021
+Bundesliga,Bayern Munich,2019/20,ingresos_totales,634.1,EUR_m,real,Money League 2021
+Bundesliga,Borussia Dortmund,2019/20,ingresos_totales,365.7,EUR_m,real,Money League 2021
+Serie A,Juventus,2019/20,ingresos_totales,397.9,EUR_m,real,Money League 2021
+Serie A,Inter de Milan,2019/20,ingresos_totales,291.5,EUR_m,real,Money League 2021

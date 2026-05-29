@@ -1,0 +1,25 @@
+liga,pais,temporada,temporada_inicio_anio,fase_covid,ingresos_totales_eur_m,ingresos_tv_eur_m,ingresos_comercial_eur_m,ingresos_taquilla_eur_m,asistencia_media,valor_plantilla_eur_m,fuentes
+LaLiga,Espana,2019/20,2019,Impacto inicial,3114.0,,,,29232.0,5430.0,ARFF2022 Chart4; Transfermarkt ES1 saison2019; Transfermarkt besucher
+LaLiga,Espana,2020/21,2020,Durante,2948.0,,,,3529.0,5220.0,ARFF2022 Chart4; Transfermarkt ES1 saison2020; Transfermarkt besucher
+LaLiga,Espana,2021/22,2021,Reapertura gradual,3277.0,,,,22972.0,5230.0,ARFF2023 Chart4; Transfermarkt ES1 saison2021; Transfermarkt besucher
+LaLiga,Espana,2022/23,2022,Recuperacion,3535.0,,,,29574.0,5260.0,ARFF2025 Chart4; Transfermarkt ES1 saison2022; Transfermarkt besucher
+LaLiga,Espana,2023/24,2023,Recuperacion,3764.0,1800.0,1264.0,700.0,29076.0,5630.0,ARFF2025 Chart4; ARFF2025 narrativa; Transfermarkt ES1 saison2023; Transfermarkt besucher; total-tv-taquilla
+LaLiga,Espana,2024/25,2024,Post / nuevo record,4000.0,,,,30015.0,5740.0,ARFF2025 chart; Transfermarkt ES1 saison2024; Transfermarkt besucher
+Premier League,Inglaterra,2019/20,2019,Impacto inicial,5123.0,,,,39315.0,8300.0,ARFF2022 Chart4; ARFF2025 Chart1; Transfermarkt GB1 saison2019; Transfermarkt besucher
+Premier League,Inglaterra,2020/21,2020,Durante,5492.0,3759.8,,,5184.0,9160.0,ARFF2022 Chart4; ARFF2025 Chart1; Transfermarkt GB1 saison2020; Transfermarkt besucher
+Premier League,Inglaterra,2021/22,2021,Reapertura gradual,6442.0,3488.0,2053.0,901.0,39516.0,9340.0,ARFF2023 Chart2; ARFF2023 Chart4; ARFF2025 Chart7; Transfermarkt GB1 saison2021; Transfermarkt besucher
+Premier League,Inglaterra,2022/23,2022,Recuperacion,6963.0,3717.3,2249.7,997.2,40236.0,11320.0,ARFF2025 Chart4; ARFF2025 Chart7; Transfermarkt GB1 saison2022; Transfermarkt besucher
+Premier League,Inglaterra,2023/24,2023,Recuperacion,7353.0,3825.0,2470.8,1058.4,38557.0,12220.0,ARFF2025 Chart4; ARFF2025 Chart7; Transfermarkt GB1 saison2023; Transfermarkt besucher
+Premier League,Inglaterra,2024/25,2024,Post / nuevo record,7855.2,3986.5,2685.8,1181.7,40474.0,12640.0,ARFF2025 Chart7; Transfermarkt GB1 saison2024; Transfermarkt besucher
+Bundesliga,Alemania,2019/20,2019,Impacto inicial,3208.0,,,,40867.0,4470.0,ARFF2022 Chart4; Transfermarkt L1 saison2019; Transfermarkt besucher
+Bundesliga,Alemania,2020/21,2020,Durante,3005.0,,,,4600.0,4800.0,ARFF2022 Chart4; Transfermarkt L1 saison2020; Transfermarkt besucher
+Bundesliga,Alemania,2021/22,2021,Reapertura gradual,3149.0,,,,22341.0,4350.0,ARFF2023 Chart4; Transfermarkt L1 saison2021; Transfermarkt besucher
+Bundesliga,Alemania,2022/23,2022,Recuperacion,3835.0,,,,42992.0,4660.0,ARFF2025 Chart4; ARFF2025 narrativa; Transfermarkt L1 saison2022; Transfermarkt besucher
+Bundesliga,Alemania,2023/24,2023,Recuperacion,3797.0,1597.0,1700.0,500.0,39506.0,4900.0,ARFF2025 Chart4; ARFF2025 narrativa; Transfermarkt L1 saison2023; Transfermarkt besucher; total-comercial-taquilla
+Bundesliga,Alemania,2024/25,2024,Post / nuevo record,3900.0,,,,38662.0,5100.0,ARFF2025 chart; Transfermarkt L1 saison2024; Transfermarkt besucher
+Serie A,Italia,2019/20,2019,Impacto inicial,2057.0,,,,27226.0,4990.0,ARFF2022 Chart4; Transfermarkt IT1 saison2019; Transfermarkt besucher
+Serie A,Italia,2020/21,2020,Durante,2527.0,,,,946.0,5440.0,ARFF2022 Chart4; Transfermarkt IT1 saison2020; Transfermarkt besucher
+Serie A,Italia,2021/22,2021,Reapertura gradual,2350.0,,,,18235.0,5300.0,ARFF2023 Chart4; Transfermarkt IT1 saison2021; Transfermarkt besucher
+Serie A,Italia,2022/23,2022,Recuperacion,2856.0,,,,29537.0,5140.0,ARFF2025 Chart4; ARFF2025 narrativa; Transfermarkt IT1 saison2022; Transfermarkt besucher
+Serie A,Italia,2023/24,2023,Recuperacion,2904.0,1504.0,1000.0,400.0,30916.0,5410.0,ARFF2025 Chart4; ARFF2025 narrativa; Transfermarkt IT1 saison2023; Transfermarkt besucher; total-comercial-taquilla
+Serie A,Italia,2024/25,2024,Post / nuevo record,3000.0,,,,30772.0,5930.0,ARFF2025 chart; Transfermarkt IT1 saison2024; Transfermarkt besucher
