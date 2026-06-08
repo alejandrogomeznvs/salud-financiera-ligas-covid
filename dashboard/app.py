@@ -81,9 +81,8 @@ club_f = club[club["liga"].isin(ligas_sel) & club["temporada_inicio_anio"].betwe
 # ── Cabecera ─────────────────────────────────────────────────────────────────
 st.markdown("# Salud financiera de las grandes ligas europeas post-COVID")
 st.markdown(
-    "¿Cómo afectó el COVID-19 a los ingresos de LaLiga, Premier League, Bundesliga y Serie A? "
-    "¿Cuánto tardaron en recuperarse? Este análisis cubre seis temporadas (2019/20 – 2024/25) "
-    "y examina ingresos, asistencia, estructura de ingresos y los 12 principales clubes."
+    "LaLiga, Premier League, Bundesliga y Serie A entre 2019/20 y 2024/25: "
+    "cuánto perdieron con el COVID, cuándo lo recuperaron y dónde están ahora."
 )
 
 # ── Hallazgos clave ───────────────────────────────────────────────────────────
@@ -268,17 +267,16 @@ with tab2:
         if irc_series:
             mejor_rec = max(irc_series, key=irc_series.get)
             st.info(
-                f"**Dato clave:** La **{mas_afectada}** fue la más afectada en el pico COVID "
+                f"La **{mas_afectada}** fue la más golpeada en 2020/21 "
                 f"({caida_all[mas_afectada]:.1f}% de caída en ingresos). "
-                f"La **{mejor_rec}** es la que más ha crecido desde entonces "
-                f"(IRC {irc_series[mejor_rec]:.0f} — un {irc_series[mejor_rec]-100:.0f}% por encima del nivel pre-COVID)."
+                f"La **{mejor_rec}** es la que más ha crecido desde entonces: "
+                f"un {irc_series[mejor_rec]-100:.0f}% por encima de lo que ingresaba antes del COVID."
             )
 
     # IRC — gráfico principal
     st.markdown("### ¿Cuándo recuperó cada liga su nivel de ingresos pre-COVID?")
     st.caption(
-        "El IRC (Índice de Recuperación COVID) mide los ingresos de cada temporada "
-        "respecto a 2019/20 = 100. Cruzar la línea de 100 significa haber recuperado el nivel anterior al COVID."
+        "Base 2019/20 = 100. Por encima de la línea discontinua, la liga ya gana más de lo que ganaba antes del COVID."
     )
 
     años_all = sorted(liga_all["temporada_inicio_anio"].unique())
@@ -398,9 +396,8 @@ with tab3:
 
     st.markdown("### ¿De dónde viene el dinero de cada liga?")
     st.caption(
-        "Los ingresos de una liga se dividen en tres grandes fuentes: "
-        "**derechos de televisión**, **ingresos comerciales** (patrocinios, merchandising) "
-        "y **taquilla** (entradas). El desglose completo está disponible para 2023/24 en las cuatro ligas."
+        "Tres fuentes: **derechos de TV**, **comercial** (patrocinios y merchandising) y **taquilla**. "
+        "Desglose disponible para 2023/24 en las cuatro ligas."
     )
 
     snap = (
@@ -449,9 +446,9 @@ with tab3:
             )
             st.plotly_chart(fig_pct, use_container_width=True)
             st.caption(
-                "La TV domina en todas las ligas, pero con diferente peso. "
-                "La Bundesliga tiene el mayor peso comercial gracias a los acuerdos de patrocinio del Bayern Munich. "
-                "La Serie A es la más dependiente de la TV y la de menor taquilla en valores absolutos."
+                "La TV es la mayor fuente en todas las ligas. "
+                "La Bundesliga destaca en comercial por el peso de los patrocinios del Bayern. "
+                "La Serie A es la más dependiente de la TV y la que menos ingresa por taquilla."
             )
 
         with col2:
@@ -504,8 +501,8 @@ with tab3:
         with col4:
             st.markdown("#### ¿Las ligas más dependientes de taquilla cayeron más durante el COVID?")
             st.caption(
-                "Scatter entre el peso de taquilla en 2023/24 y la caída de ingresos en el pico COVID (2020/21). "
-                "A mayor dependencia de taquilla, cabría esperar mayor impacto — pero los derechos TV actuaron como colchón."
+                "Si la taquilla fuera el factor clave, las ligas más dependientes de ella habrían caído más. "
+                "Los datos muestran que los derechos de TV compensaron ese impacto."
             )
             pivot_ing_all = liga.pivot(index="temporada_inicio_anio", columns="liga", values="ingresos_totales_eur_m")
             if 2019 in pivot_ing_all.index and 2020 in pivot_ing_all.index:
